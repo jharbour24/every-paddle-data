@@ -4,9 +4,9 @@
 
 ### Corrected numbers
 
-The first published counts matched plays mostly by title. A recheck against the writer's name found plays matched to a different writer's work, or listed at the wrong house.
+The counts in an earlier draft matched plays mostly by title. A recheck against the writer's name found plays matched to a different writer's work, or listed at the wrong house.
 
-| | First published | Corrected |
+| | Earlier draft | Corrected |
 |---|---|---|
 | Ownership: plays | 727 | 725 |
 | Concord | 536 | 534 |

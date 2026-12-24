@@ -6,7 +6,7 @@ The numbers behind Part One of a series on who licenses American plays, by Jared
 
 In May 2025, Concord bought Dramatists Play Service (DPS), the longtime rival of Samuel French, which it already owned. These files show how many plays that put under one owner, where playwrights took their next play, and how small theatre is inside the parent company.
 
-Some numbers here differ from the first published version. Matches were rechecked against the writer's name, and 45 plays changed. [CHANGES.md](CHANGES.md) lists every one.
+Some numbers here differ from an earlier draft of the essay. Matches were rechecked against the writer's name, and 45 plays changed. [CHANGES.md](CHANGES.md) lists every one.
 
 ## What each file supports
 
