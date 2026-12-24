@@ -1,0 +1,674 @@
+pair_id,writer,from_title,from_house,to_title,to_house,to_year
+1,A.R. Gurney,Love Letters,DPS,Sylvia,DPS,1995
+2,A.R. Gurney,Sylvia,DPS,The Cocktail Hour,DPS,2011
+3,A.R. Gurney,The Cocktail Hour,DPS,The Dining Room,DPS,2012
+4,A.R. Gurney,The Dining Room,DPS,Heresy,DPS,2014
+5,A.R. Gurney,Heresy,DPS,What I Did Last Summer,DPS,2014
+6,A.R. Gurney,What I Did Last Summer,DPS,Love and Money,DPS,2015
+7,A.R. Gurney,Love and Money,DPS,The Fourth Wall,DPS,2015
+8,A.R. Gurney,The Fourth Wall,DPS,Later Life,DPS,2016
+9,Aaron Posner,My Name Is Asher Lev,DPS,The Chosen,DPS,2010
+10,Aaron Posner,The Chosen,DPS,Who Am I This Time? (and Other Conundrums of Love),DPS,2013
+11,Aaron Posner,Who Am I This Time? (and Other Conundrums of Love),DPS,Life Sucks (Or the Present Ridiculous),DPS,2014
+12,Aaron Posner,Life Sucks (Or the Present Ridiculous),DPS,District Merchants,DPS,2015
+13,Aaron Posner,District Merchants,DPS,Stupid Fucking Bird,DPS,2016
+14,Abe Koogler,Kill Floor,DPS,Staff Meal,DPS,2024
+15,Adam Bock,The Receptionist,Samuel French,The Drunken City,Samuel French,2008
+16,Adam Bock,The Drunken City,Samuel French,A Small Fire,Samuel French,2013
+17,Adam Bock,A Small Fire,Samuel French,Swimming In the Shallows,Playscripts,2014
+18,Adam Szymkowicz,Kodachrome,Samuel French,Hearts Like Fists,DPS,2019
+19,Adam Szymkowicz,Hearts Like Fists,DPS,The Bookstore,Playscripts,2023
+20,Aditi Brennan Kapil,Love Person,Samuel French,Brahman/i: A One Hijra Stand-Up Comedy Show: Part of the Displaced Hindu Gods Trilogy,Dramatic Publishing,2014
+21,Aditi Brennan Kapil,Orange,Samuel French,Imogen Says Nothing,Samuel French,2017
+22,Ak Payne,Amani,Samuel French,Furlough’s Paradise,Samuel French,2024
+23,Alan Ayckbourn,Bedroom Farce,Samuel French,Absurd Person Singular,Samuel French,2010
+24,Alan Ayckbourn,Absurd Person Singular,Samuel French,How the Other Half Loves,Samuel French,2015
+25,Alan Ayckbourn,How the Other Half Loves,Samuel French,Things We Do for Love,Samuel French,2015
+26,Alan Ayckbourn,Things We Do for Love,Samuel French,Communicating Doors,Samuel French,2018
+27,Alan Ayckbourn,Communicating Doors,Samuel French,Round and Round the Garden,Samuel French,2019
+28,Alan Ayckbourn,Round and Round the Garden,Samuel French,Taking Steps,Samuel French,2023
+29,Alan Bennett,The Madness of George III,Samuel French,The History Boys,Samuel French,2015
+30,Alena Smith,The New Sincerity,DPS,Icebergs,DPS,2016
+31,Aleshea Harris,Is God Is,Samuel French,What to Send Up When it Goes Down,Samuel French,2018
+32,Alex Lubischer,Bobbie Clearly,Samuel French,Pivot,Samuel French,2026
+33,Alexis Scheer,Our Dear Dead Drug Lord,Samuel French,Laughs in Spanish,Samuel French,2023
+34,Alfred Uhry,The Last Night of Ballyhoo,DPS,Driving Miss Daisy,DPS,2011
+35,Alice Birch,Revolt. She Said. Revolt Again.,Samuel French,Anatomy of a Suicide,Samuel French,2017
+36,Amy Herzog,After the Revolution,DPS,4000 Miles,Samuel French,2011
+37,Amy Herzog,4000 Miles,Samuel French,Belleville,Samuel French,2011
+38,Amy Herzog,Belleville,Samuel French,The Great God Pan,DPS,2012
+39,Amy Herzog,The Great God Pan,DPS,Mary Jane,Samuel French,2017
+40,Anna Deavere Smith,Let Me Down Easy,DPS,"Twilight: Los Angeles, 1992",DPS,2015
+41,Anna Deavere Smith,"Twilight: Los Angeles, 1992",DPS,Notes From the Field,DPS,2016
+42,Anna Deavere Smith,Notes From the Field,DPS,"Fires in the Mirror: Crown Heights, Brooklyn and Other Identities",DPS,2019
+43,Anna Ziegler,Photograph 51,DPS,The Last Match,DPS,2016
+44,Anna Ziegler,The Last Match,DPS,Actually,DPS,2017
+45,Anna Ziegler,Actually,DPS,Boy,DPS,2017
+46,Anna Ziegler,Boy,DPS,The Wanderers,DPS,2017
+47,Anne Washburn,"Mr. Burns, a Post-Electric Play",Samuel French,10 out of 12,Samuel French,2015
+48,Anne Washburn,10 out of 12,Samuel French,Antlia Pneumatica,Samuel French,2016
+49,Annie Baker,Body Awareness,Samuel French,Circle Mirror Transformation,DPS,2009
+50,Annie Baker,Circle Mirror Transformation,DPS,The Aliens,DPS,2010
+51,Annie Baker,The Aliens,DPS,Uncle Vanya,Samuel French,2010
+52,Annie Baker,Uncle Vanya,Samuel French,The Flick,Samuel French,2013
+53,Annie Baker,The Flick,Samuel French,John,Samuel French,2015
+54,Annie Baker,John,Samuel French,The Antipodes,Samuel French,2017
+55,Annie Baker,The Antipodes,Samuel French,Infinite Life,Samuel French,2023
+56,Arlene Hutton,Last Train to Nibroc,DPS,According to the Chorus,TRW,2022
+57,Arlitia Jones,Running,DPS,Summerland,Samuel French,2017
+58,Athol Fugard,Statements After an Arrest Under the Immorality Act,Samuel French,The Road to Mecca,Samuel French,2010
+59,Athol Fugard,The Road to Mecca,Samuel French,The Train Driver,Samuel French,2010
+60,Athol Fugard,The Train Driver,Samuel French,The Blood Knot,Samuel French,2016
+61,Audrey Cefaly,Maytag Virgin,Samuel French,Love Is a Blue Tick Hound,Samuel French,2017
+62,Audrey Cefaly,Love Is a Blue Tick Hound,Samuel French,Alabaster,Samuel French,2019
+63,Ayad Akhtar,The Invisible Hand,DPS,Disgraced,DPS,2012
+64,Ayad Akhtar,Disgraced,DPS,The Who & The What,DPS,2013
+65,Ayad Akhtar,The Who & The What,DPS,Junk,DPS,2018
+66,Ayad Akhtar,Junk,DPS,McNeal,DPS,2024
+67,Bathsheba Doran,Kin,DPS,Ben and the Magic Paintbrush,Playscripts,2018
+68,Bekah Brunstetter,Be a Good Little Widow,Samuel French,Going to a Place Where You Already Are,Samuel French,2016
+69,Bekah Brunstetter,Going to a Place Where You Already Are,Samuel French,The Oregon Trail,Samuel French,2016
+70,Bekah Brunstetter,The Oregon Trail,Samuel French,The Cake,Samuel French,2017
+71,Bess Wohl,Make Believe,DPS,American Hero,DPS,2013
+72,Bess Wohl,American Hero,DPS,Small Mouth Sounds,DPS,2015
+73,Bess Wohl,Small Mouth Sounds,DPS,Continuity,DPS,2019
+74,Bess Wohl,Continuity,DPS,Grand Horizons,DPS,2019
+75,Bess Wohl,Grand Horizons,DPS,Camp Siegfried,DPS,2021
+76,Bess Wohl,Camp Siegfried,DPS,Liberation,DPS,2025
+77,Beth Henley,Crimes of the Heart,DPS,The Jacksonian,DPS,2011
+78,Beth Henley,The Jacksonian,DPS,Abundance,DPS,2012
+79,Beth Henley,Abundance,DPS,The Miss Firecracker Contest,DPS,2013
+80,Beth Henley,The Miss Firecracker Contest,DPS,Laugh,DPS,2014
+81,Bill Cain,9 Circles,DPS,Equivocation,DPS,2011
+82,Branden Jacobs-Jenkins,An Octoroon,DPS,Everybody,DPS,2017
+83,Branden Jacobs-Jenkins,Everybody,DPS,The Comeuppance,DPS,2023
+84,Brian Friel,Faith Healer,Samuel French,Dancing at Lughnasa,DPS,1991
+85,Brian Friel,Dancing at Lughnasa,DPS,Molly Sweeney,DPS,2011
+86,Brian Friel,Molly Sweeney,DPS,Fathers and Sons,Samuel French,2015
+87,Brian Friel,Translations,Samuel French,After Play,DPS,2025
+88,Bruce Graham,The Outgoing Tide,DPS,Something Intangible,DPS,2013
+89,Bruce Graham,Something Intangible,DPS,Stella and Lou,DPS,2013
+90,Bruce Graham,Stella and Lou,DPS,White Guy on the Bus,DPS,2014
+91,Bruce Graham,White Guy on the Bus,DPS,According to Goldman,DPS,2015
+92,Bruce Graham,According to Goldman,DPS,Funnyman,TRW,2015
+93,Bruce Norris,Clybourne Park,DPS,The Pain and the Itch,DPS,2011
+94,Bruce Norris,The Pain and the Itch,DPS,Downstate,TRW,2018
+95,Bryna Turner,Bull in a China Shop,Samuel French,At the Wedding,Samuel French,2022
+96,Carla Ching,Fast Company,Samuel French,Nomad Motel,TRW,2018
+97,Carly Mensch,Oblivion,Samuel French,Now Circa Then,Samuel French,2023
+98,Caryl Churchill,Cloud 9,Samuel French,Top Girls,Samuel French,1982
+99,Caryl Churchill,Top Girls,Samuel French,Fen,Samuel French,1983
+100,Caryl Churchill,Fen,Samuel French,Far Away,Samuel French,2000
+101,Caryl Churchill,Far Away,Samuel French,A Number,Samuel French,2010
+102,Caryl Churchill,A Number,Samuel French,Love and Information,Samuel French,2012
+103,Caryl Churchill,Love and Information,Samuel French,Escaped Alone,Samuel French,2016
+104,Caryl Churchill,Escaped Alone,Samuel French,Serious Money,Samuel French,2018
+105,Charise Castro Smith,Feathers and Teeth,DPS,The Hunchback of Seville,DPS,2015
+106,Charlayne Woodard,Neat,DPS,Flight,DPS,2012
+107,Charlayne Woodard,Flight,DPS,The Night Watcher,DPS,2012
+108,Charles Busch,Times Square Angel,Samuel French,Psycho Beach Party,Samuel French,1987
+109,Charles Busch,Psycho Beach Party,Samuel French,Red Scare on Sunset,Samuel French,1991
+110,Charles Busch,Red Scare on Sunset,Samuel French,"Die! Mommie, Die!",Samuel French,1999
+111,Charles Busch,"Die! Mommie, Die!",Samuel French,The Tale of the Allergist's Wife,Samuel French,2000
+112,Charles Busch,The Tale of the Allergist's Wife,Samuel French,The Divine Sister,Samuel French,2010
+113,Charles Busch,The Divine Sister,Samuel French,The Confession of Lily Dare,Samuel French,2020
+114,Charles Busch,The Confession of Lily Dare,Samuel French,Ibsen’s Ghost,Samuel French,2024
+115,Chelsea Marcantel,Airness,DPS,Everything is Wonderful,Samuel French,2017
+116,Chelsea Marcantel,Everything is Wonderful,Samuel French,Tiny Houses,Samuel French,2018
+117,Christian O'Reilly,Chapatti,DPS,The Good Father,DPS,2014
+118,Christopher Chen,Caught,DPS,The Late Wedding,Samuel French,2014
+119,Christopher Chen,The Late Wedding,Samuel French,Passage,DPS,2017
+120,Christopher Durang,Baby with the Bathwater,DPS,"Why Torture Is Wrong, and the People Who Love Them",DPS,2009
+121,Christopher Durang,"Why Torture Is Wrong, and the People Who Love Them",DPS,Vanya and Sonia and Masha and Spike,DPS,2012
+122,Christopher Durang,Vanya and Sonia and Masha and Spike,DPS,Turning Off the Morning News,DPS,2017
+123,Christopher Shinn,Dying City,DPS,Now or Later,DPS,2012
+124,Christopher Shinn,Now or Later,DPS,Teddy Ferrara,DPS,2012
+125,Clare Barron,Baby Screams Miracle,Samuel French,You Got Older,Samuel French,2014
+126,Clare Barron,You Got Older,Samuel French,Dance Nation,Samuel French,2017
+127,Conor McPherson,The Seafarer,DPS,Shining City,DPS,2010
+128,Conor McPherson,Shining City,DPS,St. Nicholas,DPS,2010
+129,Conor McPherson,St. Nicholas,DPS,The Weir,DPS,2010
+130,Conor McPherson,The Weir,DPS,Port Authority,DPS,2013
+131,Conor McPherson,Port Authority,DPS,The Birds,DPS,2013
+132,Conor McPherson,The Birds,DPS,The Dance of Death,DPS,2013
+133,Conor McPherson,The Dance of Death,DPS,Rum & Vodka,DPS,2014
+134,Conor McPherson,Rum & Vodka,DPS,The Night Alive,DPS,2014
+135,Craig Lucas,Reckless,DPS,Prelude to a Kiss,DPS,2012
+136,Craig Lucas,Prelude to a Kiss,DPS,Ode to Joy,DPS,2013
+137,Craig Lucas,Ode to Joy,DPS,Blue Window,Samuel French,2017
+138,Craig Lucas,Blue Window,Samuel French,I Was Most Alive with You,DPS,2018
+139,Craig Lucas,I Was Most Alive with You,DPS,The Dying Gaul,Samuel French,2024
+140,Craig Wright,The Pavilion,DPS,Mistakes Were Made,DPS,2011
+141,Craig Wright,Mistakes Were Made,DPS,Recent Tragic Events,DPS,2015
+142,Dael Orlandersmith,Yellowman,DPS,Black N Blue Boys/Broken Men,DPS,2012
+143,Dael Orlandersmith,Black N Blue Boys/Broken Men,DPS,Forever,DPS,2014
+144,Dael Orlandersmith,Forever,DPS,Beauty's Daughter,DPS,2016
+145,Dael Orlandersmith,Beauty's Daughter,DPS,Until the Flood,DPS,2016
+146,Dan LeFranc,The Big Meal,Samuel French,Rancho Viejo,Samuel French,2016
+147,Danai Gurira,Eclipsed,DPS,Familiar,Samuel French,2015
+148,Daniel Beaty,Through the Night,Samuel French,Breath and Imagination,DPS,2013
+149,David Auburn,"Summer, 1976",Samuel French,Proof,DPS,2000
+150,David Auburn,Proof,DPS,The New York Idea,DPS,2010
+151,David Auburn,The New York Idea,DPS,The Columnist,DPS,2011
+152,David Auburn,The Columnist,DPS,Lost Lake,DPS,2014
+153,David Cale,Harry Clarke,Samuel French,Sandra,Samuel French,2022
+154,David Hare,Racing Demon,Samuel French,Via Dolorosa,Samuel French,1998
+155,David Hare,Via Dolorosa,Samuel French,Stuff Happens,Samuel French,2004
+156,David Hare,Stuff Happens,Samuel French,The Vertical Hour,Samuel French,2006
+157,David Hare,The Vertical Hour,Samuel French,Skylight,Samuel French,2011
+158,David Hare,Skylight,Samuel French,Amy's View,Samuel French,2016
+159,David Henry Hwang,FOB,DPS,M. Butterfly,DPS,1988
+160,David Henry Hwang,M. Butterfly,DPS,Chinglish,DPS,2010
+161,David Henry Hwang,Chinglish,DPS,Yellow Face,DPS,2010
+162,David Henry Hwang,Yellow Face,DPS,Golden Child,DPS,2012
+163,David Ives,All in the Timing,DPS,Is He Dead?,Playscripts,2007
+164,David Ives,The School for Lies,DPS,Venus in Fur,DPS,2010
+165,David Ives,Venus in Fur,DPS,The Heir Apparent,DPS,2011
+166,David Ives,The Heir Apparent,DPS,The Liar,DPS,2011
+167,David Lindsay-Abaire,Kimberly Akimbo,DPS,Rabbit Hole,DPS,2006
+168,David Lindsay-Abaire,Rabbit Hole,DPS,Ripcord,DPS,2015
+169,David Mamet,American Buffalo,Samuel French,Oleanna,DPS,1992
+170,David Mamet,Oleanna,DPS,Boston Marriage,DPS,2010
+171,David Mamet,Boston Marriage,DPS,Glengarry Glen Ross,Samuel French,2010
+172,David Mamet,Glengarry Glen Ross,Samuel French,Race,Samuel French,2011
+173,David Mamet,Race,Samuel French,Speed-the-Plow,Samuel French,2018
+174,David Rambo,The Lady with All the Answers,DPS,The Ice-Breaker,DPS,2014
+175,David Rambo,The Ice-Breaker,DPS,The Tug of War,DPS,2016
+176,Deborah Zoe Laufer,End Days,Samuel French,Informed Consent,Samuel French,2013
+177,Deborah Zoe Laufer,Informed Consent,Samuel French,The Last Schwartz,Samuel French,2016
+178,Deborah Zoe Laufer,The Last Schwartz,Samuel French,The Last Yiddish Speaker,TRW,2023
+179,Del Shores,Sordid Lives,Samuel French,This Side of Crazy,Samuel French,2019
+180,Dominique Morisseau,Paradise Blue,Samuel French,Sunset Baby,Samuel French,2013
+181,Dominique Morisseau,Sunset Baby,Samuel French,Blood at the Root,Samuel French,2014
+182,Dominique Morisseau,Blood at the Root,Samuel French,Skeleton Crew,Samuel French,2016
+183,Dominique Morisseau,Skeleton Crew,Samuel French,Pipeline,Samuel French,2017
+184,Dominique Morisseau,Pipeline,Samuel French,Mud Row,Samuel French,2018
+185,Dominique Morisseau,Mud Row,Samuel French,Confederates,Samuel French,2022
+186,Donald Margulies,Collected Stories,DPS,Dinner With Friends,DPS,1999
+187,Donald Margulies,Dinner With Friends,DPS,Shipwrecked! An Entertainment,DPS,2007
+188,Donald Margulies,Shipwrecked! An Entertainment,DPS,Shipwrecked! An Entertainment. The Amazing Adventures of Louis de Rougemont (as told by himself),DPS,2007
+189,Donald Margulies,Shipwrecked! An Entertainment. The Amazing Adventures of Louis de Rougemont (as told by himself),DPS,Time Stands Still,DPS,2009
+190,Donald Margulies,Time Stands Still,DPS,Sight Unseen,DPS,2011
+191,Donald Margulies,Sight Unseen,DPS,Coney Island Christmas,DPS,2012
+192,Donald Margulies,Coney Island Christmas,DPS,The Country House,DPS,2014
+193,Donald Margulies,The Country House,DPS,The Model Apartment,DPS,2016
+194,Donald Margulies,The Model Apartment,DPS,Long Lost,DPS,2018
+195,Donja R. Love,Fireflies,DPS,Sugar in Our Wounds,DPS,2018
+196,Donja R. Love,Sugar in Our Wounds,DPS,one in two,DPS,2019
+197,Donnetta Lavinia Grays,Last Night and the Night Before,Samuel French,Where We Stand,Samuel French,2020
+198,Doug Wright,I Am My Own Wife,DPS,Quills,DPS,2011
+199,Doug Wright,Quills,DPS,Posterity,DPS,2014
+200,Doug Wright,Posterity,DPS,"Good Night, Oscar",TRW,2024
+201,Douglas Carter Beane,The Little Dog Laughed,DPS,The Nance,DPS,2015
+202,Duncan Macmillan,Lungs,DPS,"People, Places & Things",DPS,2022
+203,E.M. Lewis,The Gun Show,Samuel French,Dorothy’s Dictionary,Samuel French,2022
+204,"Ed Howard, Joe Sears, Jaston Williams",A Tuna Christmas,Samuel French,Red White and Tuna,Samuel French,2010
+205,"Ed Howard, Joe Sears, Jaston Williams",Red White and Tuna,Samuel French,Greater Tuna,Samuel French,2012
+206,Edward Albee,At Home at the Zoo,DPS,A Delicate Balance,Samuel French,1966
+207,Edward Albee,A Delicate Balance,Samuel French,Three Tall Women,DPS,1991
+208,Edward Albee,Three Tall Women,DPS,"The Goat, or Who Is Sylvia?",DPS,2002
+209,Edward Albee,"The Goat, or Who Is Sylvia?",DPS,Occupant,Samuel French,2008
+210,Edward Albee,Occupant,Samuel French,"Me, Myself & I",DPS,2010
+211,Edward Albee,"Me, Myself & I",DPS,Tiny Alice,DPS,2010
+212,Edward Albee,Tiny Alice,DPS,Who’s Afraid of Virginia Woolf?,DPS,2010
+213,Edward Albee,Who’s Afraid of Virginia Woolf?,DPS,Seascape,DPS,2011
+214,Edward Albee,Seascape,DPS,The Play about the Baby,DPS,2016
+215,Eleanor Burgess,Start Down,Samuel French,The Niceties,Samuel French,2018
+216,Emily Mann,Execution of Justice,Samuel French,"Having Our Say, The Delany Sisters' First 100 Years",DPS,1995
+217,Emily Mann,"Having Our Say, The Delany Sisters' First 100 Years",DPS,Scenes from a Marriage,DPS,2014
+218,Emily Mann,Scenes from a Marriage,DPS,Having Our Say,DPS,2015
+219,Emily Mann,Having Our Say,DPS,Gloria: A Life,DPS,2019
+220,Enda Walsh,The New Electric Ballroom,Samuel French,Walworth Farce,Samuel French,2010
+221,Eric Coble,My Barking Dog,DPS,The Velocity of Autumn,DPS,2010
+222,Eric Coble,The Velocity of Autumn,DPS,The Giver,Dramatic Publishing,2011
+223,Eric Coble,Bright Ideas,DPS,Huck Finn,DPS,2016
+224,Eric Coble,Huck Finn,DPS,For Better,Samuel French,2017
+225,Eric Coble,For Better,Samuel French,Sherlock Holmes: The Baker Street Irregulars,Dramatic Publishing,2017
+226,Frank Galati,The Grapes of Wrath,DPS,East of Eden,DPS,2015
+227,George Brant,Grounded,Samuel French,Marie and Rosetta,Samuel French,2016
+228,George Brant,Marie and Rosetta,Samuel French,Into the Breeches!,Samuel French,2017
+229,George C. Wolfe,Spunk,DPS,The Colored Museum,DPS,2012
+230,Gina Gionfriddo,Becky Shaw,DPS,"Rapture, Blister, Burn",DPS,2012
+231,Gina Gionfriddo,"Rapture, Blister, Burn",DPS,After Ashley,DPS,2013
+232,Gina Gionfriddo,After Ashley,DPS,Can You Forgive Her?,DPS,2016
+233,Halley Feiffer,I'm Gonna Pray for You So Hard,DPS,The Pain of My Belligerence,DPS,2018
+234,Hamish Linklater,The Cheats,DPS,The Vandal,DPS,2019
+235,Hansol Jung,No More Sad Things,Samuel French,Among the Dead,Samuel French,2016
+236,Hansol Jung,Among the Dead,Samuel French,Cardboard Piano,Samuel French,2016
+237,Hansol Jung,Cardboard Piano,Samuel French,Wild Goose Dreams,Samuel French,2017
+238,Hansol Jung,Wild Goose Dreams,Samuel French,Wolf Play,Samuel French,2018
+239,Hansol Jung,Wolf Play,Samuel French,Merry Me,Samuel French,2023
+240,Harvey Fierstein,Torch Song Trilogy,Samuel French,Casa Valentina,DPS,2015
+241,Harvey Fierstein,Casa Valentina,DPS,Bella Bella,DPS,2019
+242,Heather Raffo,Noura,Samuel French,9 Parts of Desire,DPS,2019
+243,Heidi Schreck,Grand Concourse,Samuel French,The Consultant,Samuel French,2014
+244,Heidi Schreck,The Consultant,Samuel French,What the Constitution Means to Me,Samuel French,2018
+245,"Henry Lewis, Jonathan Sayer, Henry Shields",The Play That Goes Wrong,DPS,Peter Pan Goes Wrong,DPS,2025
+246,Idris Goodwin,Bars and Measures,DPS,Hype Man,Playscripts,2018
+247,Isaac Gómez,The Way She Spoke,Samuel French,The Night Shift Before Christmas,Samuel French,2024
+248,Israel Horovitz,My Old Lady,Samuel French,Man in Snow,Samuel French,2000
+249,Israel Horovitz,Man in Snow,Samuel French,Lebensraum,Samuel French,2015
+250,J.T. Rogers,Blood and Gifts,DPS,Oslo,DPS,2018
+251,Jackie Sibblies Drury,Really,DPS,Fairview,DPS,2018
+252,Jackie Sibblies Drury,Fairview,DPS,Marys Seacole,DPS,2019
+253,Jaclyn Backhaus,You On the Moors Now,DPS,Men on Boats,DPS,2017
+254,Jaclyn Backhaus,Men on Boats,DPS,India Pale Ale,DPS,2018
+255,Jaclyn Backhaus,India Pale Ale,DPS,Wives,DPS,2019
+256,James Graham,Ink,Samuel French,Labour of Love,Samuel French,2017
+257,James Ijames,WHITE,DPS,Kill Move Paradise,DPS,2017
+258,James Ijames,Kill Move Paradise,DPS,The Most Spectacularly Lamentable Trial of Miz Martha Washington,DPS,2019
+259,James Ijames,The Most Spectacularly Lamentable Trial of Miz Martha Washington,DPS,Fat Ham,Samuel French,2023
+260,James Sherman,Jacob and Jack,DPS,Jest a Second,DPS,2015
+261,Jane Anderson,Defying Gravity,Samuel French,The Escort,DPS,2010
+262,Jane Anderson,The Escort,DPS,Mother of the Maid,Samuel French,2018
+263,Jane Anderson,Mother of the Maid,Samuel French,The Quality of Life,Samuel French,2019
+264,Jason Odell Williams,Handle with Care,DPS,Church & State,DPS,2019
+265,Jeffrey Hatcher,A Picasso,DPS,Ten Chimneys,DPS,2010
+266,Jeffrey Hatcher,Ten Chimneys,DPS,The Turn of the Screw,DPS,2010
+267,Jeffrey Hatcher,The Turn of the Screw,DPS,The Government Inspector,DPS,2011
+268,Jeffrey Hatcher,The Government Inspector,DPS,Three Viewings,DPS,2011
+269,Jeffrey Hatcher,Three Viewings,DPS,Dr. Jekyll and Mr. Hyde,DPS,2012
+270,Jeffrey Hatcher,Dr. Jekyll and Mr. Hyde,DPS,Mrs. Mannerly,DPS,2013
+271,Jeffrey Hatcher,Mrs. Mannerly,DPS,Wait Until Dark,DPS,2013
+272,Jeffrey Hatcher,Wait Until Dark,DPS,Compleat Female Stage Beauty,DPS,2014
+273,Jeffrey Hatcher,Compleat Female Stage Beauty,DPS,The League of Youth,DPS,2015
+274,Jeffrey Hatcher,The League of Youth,DPS,Holmes and Watson,DPS,2016
+275,Jeffrey Hatcher,Holmes and Watson,DPS,When We Dead Awaken,DPS,2016
+276,Jen Silverman,The Roommate,Samuel French,Collective Rage,Samuel French,2016
+277,Jen Silverman,Collective Rage,Samuel French,The Moors,Samuel French,2016
+278,Jen Silverman,The Moors,Samuel French,Witch,Samuel French,2018
+279,Jennifer Haley,Neighborhood 3: Requisition of Doom,Samuel French,The Nether,Samuel French,2013
+280,Jerry Mayer,A Love Affair,Samuel French,2 Across,Samuel French,2004
+281,Jessica Dickey,The Amish Project,Samuel French,Charles Ives Take Me Home,Samuel French,2013
+282,Jessica Dickey,Charles Ives Take Me Home,Samuel French,Row After Row,DPS,2014
+283,Jessica Dickey,Row After Row,DPS,The Rembrandt,Samuel French,2017
+284,Jez Butterworth,Mojo,DPS,The Night Heron,DPS,2012
+285,Jiehae Park,Peerless,Samuel French,Hannah and the Dread Gazebo,Samuel French,2017
+286,Jim Leonard Jr.,The Diviners,Samuel French,And They Dance Real Slow in Jackson,DPS,2010
+287,Joanna Murray-Smith,Honour,DPS,Switzerland,DPS,2014
+288,Jocelyn Bioh,Nollywood Dreams,DPS,"School Girls; Or, the African Mean Girls Play",DPS,2017
+289,Joe Calarco,Walter Cronkite Is Dead,DPS,Shakespeare's R&J,DPS,2012
+290,Joe DiPietro,Over the River and Through the Woods,DPS,The Last Romance,DPS,2011
+291,Joe DiPietro,The Last Romance,DPS,The Art of Murder,DPS,2014
+292,Joe DiPietro,Living on Love,DPS,Clever Little Lies,DPS,2016
+293,Joe DiPietro,Clever Little Lies,DPS,Conscience,DPS,2020
+294,John Cariani,"Almost, Maine",DPS,Last Gas,DPS,2010
+295,John Cariani,Last Gas,DPS,LOVE / SICK,DPS,2012
+296,John Guare,The House of Blue Leaves,Samuel French,A Free Man of Color,DPS,2010
+297,John Guare,A Free Man of Color,DPS,Lake Hollywood,DPS,2011
+298,John Guare,Lake Hollywood,DPS,Six Degrees of Separation,DPS,2013
+299,John Guare,Six Degrees of Separation,DPS,Lydie Breeze Trilogy: Part II,DPS,2017
+300,John Kolvenbach,On an Average Day,DPS,Love Song,DPS,2023
+301,John Logan,Red,DPS,Never the Sinner,Samuel French,2013
+302,John Logan,Never the Sinner,Samuel French,I'll Eat You Last: A Chat with Sue Mengers,DPS,2019
+303,John Patrick Shanley,Danny and the Deep Blue Sea,DPS,Doubt,DPS,2004
+304,John Patrick Shanley,Doubt,DPS,Storefront Church,DPS,2013
+305,John Patrick Shanley,Storefront Church,DPS,Outside Mullingar,DPS,2014
+306,John Patrick Shanley,Outside Mullingar,DPS,Prodigal Son,DPS,2015
+307,John Patrick Shanley,Prodigal Son,DPS,The Portuguese Kid,DPS,2017
+308,John Patrick Shanley,The Portuguese Kid,DPS,Brooklyn Laundry,DPS,2024
+309,Johnna Adams,Gidion's Knot,DPS,World Builders,DPS,2018
+310,Jon Marans,Old Wicked Songs,DPS,The Temperamentals,DPS,2011
+311,Jon Marans,The Temperamentals,DPS,A Strange and Separate People,DPS,2013
+312,Jones Hope Wooten,The Wild Women of Winedale,DPS,Always A Bridesmaid,DPS,2024
+313,Jordan Harrison,Amazons and Their Men,Samuel French,Marjorie Prime,Samuel French,2014
+314,Jordan Harrison,Marjorie Prime,Samuel French,The Grown-Up,Samuel French,2014
+315,Jordan Harrison,The Grown-Up,Samuel French,Log Cabin,Samuel French,2018
+316,Jordan Harrison,Log Cabin,Samuel French,The Amateurs,Samuel French,2019
+317,Jordan Harrison,The Amateurs,Samuel French,The Antiquities,Samuel French,2025
+318,Joshua Harmon,Bad Jews,Samuel French,Significant Other,Samuel French,2015
+319,Joshua Harmon,Significant Other,Samuel French,Admissions,Samuel French,2018
+320,Joshua Harmon,Admissions,Samuel French,Skintight,Samuel French,2018
+321,Joshua Harmon,Skintight,Samuel French,Prayer for the French Republic,Samuel French,2022
+322,Joshua Harmon,Prayer for the French Republic,Samuel French,We Had a World,Samuel French,2025
+323,Julia Cho,The Language Archive,DPS,Aubergine,DPS,2016
+324,Julia Cho,Aubergine,DPS,Office Hour,DPS,2017
+325,Julia Cho,Office Hour,DPS,The Piano Teacher,DPS,2018
+326,Julia May Jonas,A Woman Among Women,Samuel French,Problems Between Sisters,Samuel French,2024
+327,Karen Hartman,Roz and Ray,Samuel French,Project Dawn,Samuel French,2017
+328,Karen Hartman,Project Dawn,Samuel French,The Book of Joseph,Samuel French,2017
+329,Karen Zacarías,Legacy of Light,Samuel French,The Book Club Play,Dramatic Publishing,2011
+330,Karen Zacarías,Destiny of Desire,Samuel French,Native Gardens,Samuel French,2015
+331,Kate Hamill,Little Women,DPS,Pride and Prejudice,DPS,2010
+332,Kate Hamill,Pride and Prejudice,DPS,Sense and Sensibility,DPS,2014
+333,Kate Hamill,Sense and Sensibility,DPS,Vanity Fair,DPS,2016
+334,Katherine DiSavino,Nana's Naughty Knickers,Samuel French,Things My Mother Taught Me,Samuel French,2012
+335,Katori Hall,Hoodoo Love,DPS,The Mountaintop,DPS,2012
+336,Katori Hall,The Mountaintop,DPS,Our Lady of Kibeho,DPS,2014
+337,Katori Hall,Our Lady of Kibeho,DPS,The Hot Wing King,DPS,2020
+338,Keiko Green,Empty Ride,Samuel French,You Are Cordially Invited to the End of the World!,Samuel French,2025
+339,Keith Bunin,The Busy World Is Hushed,DPS,The Coast Starlight,TRW,2019
+340,Ken Ludwig,Ken Ludwig's Treasure Island,Samuel French,The Three Musketeers,Samuel French,2012
+341,Ken Ludwig,The Three Musketeers,Samuel French,Agatha Christie's Murder on the Orient Express,Samuel French,2017
+342,Ken Ludwig,Agatha Christie's Murder on the Orient Express,Samuel French,Ken Ludwig's Sherwood: The Adventures of Robin Hood,Samuel French,2017
+343,Ken Ludwig,Ken Ludwig's Sherwood: The Adventures of Robin Hood,Samuel French,Ken Ludwig's 'Twas the Night Before Christmas,Samuel French,2018
+344,Ken Ludwig,Ken Ludwig's 'Twas the Night Before Christmas,Samuel French,Ken Ludwig's The Gods of Comedy,Samuel French,2018
+345,Ken Urban,The Correspondent,DPS,A Future Perfect,DPS,2014
+346,Ken Urban,A Future Perfect,DPS,A Guide for the Homesick,DPS,2015
+347,Ken Urban,A Guide for the Homesick,DPS,The Remains,DPS,2018
+348,Kenneth Lonergan,The Waverly Gallery,Samuel French,Lobby Hero,DPS,2001
+349,Kenneth Lonergan,Lobby Hero,DPS,This Is Our Youth,DPS,2016
+350,Kia Corthron,A Cool Dip In the Barren Saharan Crick,Samuel French,Splash Hatch on the E Going Down,DPS,2023
+351,Kirsten Greenidge,Milk Like Sugar,Samuel French,Feeding Beatrice,Samuel French,2019
+352,Lanford Wilson,Talley's Folly,DPS,Burn This,DPS,1987
+353,Lanford Wilson,Burn This,DPS,Hot L Baltimore,DPS,2010
+354,Lanford Wilson,Hot L Baltimore,DPS,Fifth of July,DPS,2011
+355,Lanford Wilson,Fifth of July,DPS,Talley & Son,DPS,2014
+356,Lanford Wilson,Talley & Son,DPS,Sympathetic Magic,DPS,2023
+357,Laura Eason,Sex With Strangers,DPS,The Undeniable Sound of Right Now,DPS,2018
+358,Lauren Gunderson,Bauer,DPS,Silent Sky,DPS,2013
+359,Lauren Gunderson,Silent Sky,DPS,The Taming,Playscripts,2013
+360,Lauren Gunderson,Ada and the Engine,DPS,The Revolutionists,DPS,2016
+361,Lauren Gunderson,The Revolutionists,DPS,The Book of Will,DPS,2017
+362,Lauren Gunderson,The Book of Will,DPS,Natural Shocks,DPS,2018
+363,Lauren Gunderson,Natural Shocks,DPS,The Half Life of Marie Curie,DPS,2019
+364,Lauren Gunderson,The Half Life of Marie Curie,DPS,Anthropology,DPS,2023
+365,Lauren Gunderson,Anthropology,DPS,Artemisia,DPS,2023
+366,Lauren Gunderson,Artemisia,DPS,Louisa May Alcott’s Little Women,DPS,2024
+367,"Lauren Gunderson, Margot Melcon",Miss Bennet: Christmas at Pemberley,DPS,The Wickhams: Christmas at Pemberley,DPS,2018
+368,Lauren Yee,Hookman,Samuel French,In a Word,Samuel French,2015
+369,Lauren Yee,In a Word,Samuel French,Samsara,Samuel French,2015
+370,Lauren Yee,Samsara,Samuel French,King of the Yees,Samuel French,2017
+371,Lauren Yee,King of the Yees,Samuel French,Cambodian Rock Band,Samuel French,2018
+372,Lauren Yee,Cambodian Rock Band,Samuel French,The Great Leap,Samuel French,2018
+373,Lauren Yee,The Great Leap,Samuel French,Young Americans,Samuel French,2023
+374,Lee Blessing,Eleemosynary,DPS,A Body of Water,DPS,2005
+375,Lee Blessing,A Body of Water,DPS,A Walk in the Woods,DPS,2010
+376,Lee Blessing,A Walk in the Woods,DPS,Chesapeake,DPS,2010
+377,Lee Blessing,Chesapeake,DPS,Fortinbras,DPS,2010
+378,Lee Blessing,Fortinbras,DPS,Great Falls,DPS,2010
+379,Lee Blessing,Great Falls,DPS,Independence,DPS,2010
+380,Lee Blessing,Independence,DPS,Going to St. Ives,DPS,2013
+381,Lee Blessing,Going to St. Ives,DPS,The Authentic Life of Billy the Kid,Samuel French,2019
+382,Lee Hall,The Pitmen Painters,DPS,Shakespeare in Love,Samuel French,2014
+383,Leslye Headland,Assistance,DPS,Bachelorette,DPS,2011
+384,Lindsay Joelle,Trayf,DPS,The Garbologists,DPS,2021
+385,Lindsey Ferrentino,Ugly Lies the Bone,Samuel French,Amy and the Orphans,Samuel French,2018
+386,Lisa D'Amour,Detroit,DPS,Airline Highway,DPS,2016
+387,Lisa Kron,In the Wake,DPS,2.5 Minute Ride,Dramatic Publishing,2012
+388,Lisa Loomer,Distracted,DPS,Homefree,DPS,2015
+389,Lisa Loomer,Homefree,DPS,Roe,DPS,2015
+390,Lisa Loomer,Roe,DPS,Expecting Isabel,DPS,2016
+391,Liz Duffy Adams,Or,DPS,Born With Teeth,TRW,2022
+392,Lloyd Suh,American Hwangap,Samuel French,The Chinese Lady,DPS,2018
+393,Lloyd Suh,The Chinese Lady,DPS,Franklinland,TRW,2022
+394,Lucas Hnath,Death Tax,DPS,Isaac's Eye,DPS,2014
+395,Lucas Hnath,Isaac's Eye,DPS,The Christians,DPS,2014
+396,Lucas Hnath,The Christians,DPS,Red Speedo,DPS,2015
+397,Lucas Hnath,Red Speedo,DPS,Hillary and Clinton,DPS,2016
+398,Lucas Hnath,Hillary and Clinton,DPS,"A Doll's House, Part 2",DPS,2017
+399,Lucas Hnath,"A Doll's House, Part 2",DPS,The Thin Place,Samuel French,2019
+400,Lucy Kirkwood,Chimerica,DPS,The Children,DPS,2016
+401,Lucy Kirkwood,The Children,DPS,Mosquitoes,DPS,2019
+402,Lucy Prebble,Enron,DPS,The Effect,DPS,2012
+403,Luis Alfaro,Oedipus El Rey,DPS,Mojada,DPS,2019
+404,Lydia R. Diamond,Harriet Jacobs,Samuel French,Stick Fly,Samuel French,2011
+405,Lydia R. Diamond,Stick Fly,Samuel French,The Gift Horse,Dramatic Publishing,2016
+406,Lynn Nottage,Las Meninas,DPS,Intimate Apparel,DPS,2003
+407,Lynn Nottage,Intimate Apparel,DPS,Fabulation; or The Re-Education of Undine,DPS,2004
+408,Lynn Nottage,Fabulation; or The Re-Education of Undine,DPS,Ruined,DPS,2008
+409,Lynn Nottage,Ruined,DPS,Crumbs from the Table of Joy,DPS,2010
+410,Lynn Nottage,Crumbs from the Table of Joy,DPS,"By the Way, Meet Vera Stark",DPS,2012
+411,Lynn Nottage,"By the Way, Meet Vera Stark",DPS,Sweat,DPS,2017
+412,Lynn Nottage,Sweat,DPS,Clyde’s,DPS,2019
+413,Lynn Nottage,Clyde’s,DPS,Mlima’s Tale,DPS,2019
+414,Madeleine George,Precious Little,Samuel French,The (curious case of the) Watson Intelligence,Samuel French,2013
+415,Madeleine George,The (curious case of the) Watson Intelligence,Samuel French,Hurricane Diane,Samuel French,2019
+416,Marcus Gardley,Every Tongue Confess,DPS,The House that WIll Not Stand,DPS,2018
+417,Margaret Raether,Jeeves Intervenes,DPS,Jeeves at Sea,Playscripts,2015
+418,Marina Carr,By the Bog of Cats,DPS,Woman and Scarecrow,DPS,2023
+419,Mark St. Germain,Freud's Last Session,DPS,Best of Enemies,DPS,2012
+420,Mark St. Germain,Best of Enemies,DPS,Camping With Henry and Tom,Samuel French,2012
+421,Mark St. Germain,Camping With Henry and Tom,Samuel French,The Gifts of the Magi,DPS,2013
+422,Mark St. Germain,The Gifts of the Magi,DPS,Dancing Lessons,DPS,2015
+423,Mark St. Germain,Dancing Lessons,DPS,Scott and Hem,DPS,2015
+424,Mark St. Germain,Scott and Hem,DPS,Relativity,DPS,2016
+425,Mark St. Germain,Becoming Dr. Ruth,DPS,The God Committee,Samuel French,2018
+426,Mark St. Germain,The God Committee,Samuel French,George Washington's Teeth,Samuel French,2019
+427,Mark St. Germain,George Washington's Teeth,Samuel French,Magdalene,TRW,2019
+428,Martin McDonagh,The Cripple of Inishmaan,DPS,The Beauty Queen of Leenane,DPS,1998
+429,Martin McDonagh,The Beauty Queen of Leenane,DPS,The Lieutenant of Inishmore,DPS,2001
+430,Martin McDonagh,The Lieutenant of Inishmore,DPS,The Pillowman,DPS,2003
+431,Martin McDonagh,The Pillowman,DPS,A Behanding in Spokane,DPS,2010
+432,Martin McDonagh,A Behanding in Spokane,DPS,A Skull in Connemara,DPS,2010
+433,Martin McDonagh,A Skull in Connemara,DPS,The Lonesome West,DPS,2012
+434,Martin McDonagh,The Lonesome West,DPS,Hangmen,DPS,2015
+435,Martin Moran,All the Rage,DPS,Theo,DPS,2019
+436,Martyna Majok,Cost of Living,DPS,Ironbound,DPS,2016
+437,Martyna Majok,Ironbound,DPS,Queens,DPS,2018
+438,Martyna Majok,Queens,DPS,Sanctuary City,TRW,2019
+439,Martín Zimmerman,On the Exhale,Samuel French,Simona’s Search,Samuel French,2024
+440,Mary Zimmerman,The Secret in the Wings,Samuel French,Journey to the West,Samuel French,1995
+441,Mary Zimmerman,Journey to the West,Samuel French,The Odyssey,Samuel French,2010
+442,Mary Zimmerman,The Odyssey,Samuel French,Metamorphoses,Samuel French,2012
+443,Mat Smart,The Agitators,Samuel French,"Eden Prairie, 1971",Dramatic Publishing,2019
+444,Matthew Lopez,The Whipping Man,Samuel French,Somewhere,TRW,2011
+445,Matthew Lopez,The Legend of Georgia McBride,DPS,Zoey's Perfect Wedding,TRW,2017
+446,Meg Miroshnik,The Fairytale Lives of Russian Girls,Samuel French,The Tall Girls,Samuel French,2014
+447,Melanie Marnich,These Shining Lives,DPS,A Sleeping Country,DPS,2010
+448,Melissa James Gibson,This,DPS,Placebo,DPS,2014
+449,Melissa James Gibson,Placebo,DPS,What Rhymes With America,DPS,2015
+450,Melissa Ross,Of Good Stock,DPS,Thinner Than Water,DPS,2014
+451,Melissa Ross,Thinner Than Water,DPS,Nice Girl,DPS,2017
+452,Mfoniso Udofia,Her Portmanteau,DPS,Sojourners,DPS,2016
+453,Michael Frayn,Noises Off,Samuel French,Copenhagen,Samuel French,1998
+454,Michael Frayn,Copenhagen,Samuel French,Wild Honey,Samuel French,2017
+455,Michael Hollinger,Ghost-Writer,DPS,Red Herring,DPS,2012
+456,Michael Hollinger,Red Herring,DPS,Hope and Gravity,DPS,2013
+457,Michael Hollinger,Hope and Gravity,DPS,Incorruptible,DPS,2013
+458,Michael Hollinger,Incorruptible,DPS,Under the Skin,DPS,2014
+459,Michael Hollinger,Under the Skin,DPS,Sing the Body Electric,TRW,2017
+460,Mike Bartlett,Contractions,DPS,Cock,DPS,2013
+461,Mike Bartlett,Cock,DPS,King Charles III,DPS,2016
+462,Mike Bartlett,King Charles III,DPS,"Love, Love, Love",DPS,2016
+463,Mike Lew,Microcrisis,DPS,Bike America,Samuel French,2013
+464,Mike Lew,Bike America,Samuel French,Tiger Style!,DPS,2015
+465,Mike Lew,Tiger Style!,DPS,Teenage Dick,DPS,2018
+466,Molly Smith Metzler,Elemeno Pea,Samuel French,The May Queen,Dramatic Publishing,2015
+467,Morgan Gould,I Wanna Fucking Tear You Apart,Samuel French,"Jennifer, Who Is Leaving",Samuel French,2023
+468,Nagle Jackson,Taking Leave,DPS,At This Evening's Performance,DPS,2016
+469,Nathan Alan Davis,"Dontrell, Who Kissed the Sea",Samuel French,Nat Turner in Jerusalem,Samuel French,2016
+470,Nathan Alan Davis,Nat Turner in Jerusalem,Samuel French,Origin Story,Samuel French,2021
+471,Nathan Alan Davis,Origin Story,Samuel French,"Eternal Life, Part 1",Samuel French,2023
+472,Nathan Alan Davis,"Eternal Life, Part 1",Samuel French,The High Ground,Samuel French,2023
+473,Nathan Alan Davis,The High Ground,Samuel French,The Refuge Plays,Samuel French,2023
+474,Neil LaBute,The Break of Noon,DPS,reasons to be pretty,DPS,2010
+475,Neil LaBute,reasons to be pretty,DPS,This is How It Goes,Broadway Play Publishing,2012
+476,Neil LaBute,The Money Shot,DPS,The Way We Get By,DPS,2016
+477,Neil Simon,Prisoner of Second Avenue,Samuel French,The Sunshine Boys,Samuel French,1972
+478,Neil Simon,The Sunshine Boys,Samuel French,Biloxi Blues,Samuel French,1984
+479,Neil Simon,Biloxi Blues,Samuel French,Broadway Bound,Samuel French,1986
+480,Neil Simon,Broadway Bound,Samuel French,Lost in Yonkers,Samuel French,1991
+481,Neil Simon,Lost in Yonkers,Samuel French,God's Favorite,Samuel French,2010
+482,Neil Simon,God's Favorite,Samuel French,Laughter on the 23rd Floor,Samuel French,2010
+483,Neil Simon,Laughter on the 23rd Floor,Samuel French,The Star Spangled Girl,DPS,2010
+484,Neil Simon,The Star Spangled Girl,DPS,Barefoot in the Park,Samuel French,2014
+485,Neil Simon,Barefoot in the Park,Samuel French,Brighton Beach Memoirs,Samuel French,2014
+486,Neil Simon,Brighton Beach Memoirs,Samuel French,Chapter Two,Samuel French,2014
+487,Neil Simon,Chapter Two,Samuel French,Last of the Red Hot Lovers,Samuel French,2014
+488,Neil Simon,Last of the Red Hot Lovers,Samuel French,Plaza Suite,Samuel French,2019
+489,Ngozi Anyanwu,Good Grief,DPS,The Homecoming Queen,DPS,2017
+490,Nick Jones,Important Hats of the Twentieth Century,Samuel French,Verité,Samuel French,2015
+491,Nick Payne,If There Is I Haven't Found It Yet,DPS,Constellations,DPS,2012
+492,Nick Payne,Constellations,DPS,Incognito,DPS,2015
+493,Nilo Cruz,Two Sisters and a Piano,DPS,Anna in the Tropics,DPS,2002
+494,Noah Haidle,Smokefall,DPS,Birthday Candles,Samuel French,2022
+495,Paul Rudnick,Regrets Only,DPS,The New Century,DPS,2010
+496,Paul Slade Smith,Unnecessary Farce,DPS,Theatre People or The Angel Next Door,DPS,2023
+497,Paula Vogel,The Baltimore Waltz,DPS,How I Learned to Drive,DPS,1997
+498,Paula Vogel,How I Learned to Drive,DPS,The Mineola Twins,DPS,1999
+499,Paula Vogel,The Mineola Twins,DPS,The Long Christmas Ride Home,DPS,2010
+500,Paula Vogel,The Long Christmas Ride Home,DPS,The Oldest Profession,DPS,2010
+501,Paula Vogel,The Oldest Profession,DPS,A Civil War Christmas,DPS,2011
+502,Paula Vogel,A Civil War Christmas,DPS,Indecent,DPS,2015
+503,Pearl Cleage,Blues for an Alabama Sky,DPS,Bourbon at the Border,DPS,2011
+504,Pearl Cleage,Bourbon at the Border,DPS,Flyin’ West,DPS,2011
+505,Peter Morgan,Frost/Nixon,DPS,The Audience,DPS,2016
+506,Peter Shaffer,Equus,Samuel French,Amadeus,Samuel French,1979
+507,Peter Shaffer,Amadeus,Samuel French,Lettice and Lovage,Samuel French,1990
+508,Peter Sinn Nachtrieb,boom,DPS,Hunter Gatherers,DPS,2011
+509,Peter Sinn Nachtrieb,Hunter Gatherers,DPS,The Totalitarians,DPS,2013
+510,Peter Sinn Nachtrieb,The Totalitarians,DPS,Bob: A Life in Five Acts,DPS,2018
+511,Philip Dawkins,Le Switch,DPS,The Burn,DPS,2018
+512,Philip Ridley,Tender Napalm,DPS,Radiant Vermin,DPS,2018
+513,Qui Nguyen,Vietgone,Samuel French,Poor Yella Rednecks,Samuel French,2019
+514,Qui Nguyen,Poor Yella Rednecks,Samuel French,Living Dead in Denmark,Broadway Play Publishing,2022
+515,Quiara Alegría Hudes,Yemaya's Belly,DPS,26 Miles,DPS,2011
+516,Quiara Alegría Hudes,26 Miles,DPS,Water by the Spoonful,DPS,2012
+517,Quiara Alegría Hudes,Water by the Spoonful,DPS,The Happiest Song Plays Last,DPS,2013
+518,Quiara Alegría Hudes,The Happiest Song Plays Last,DPS,Daphne’s Dive,DPS,2026
+519,Rachel Bonds,Five Mile Lake,Samuel French,Swimmers,Samuel French,2016
+520,Rachel Bonds,Swimmers,Samuel French,"Sundown, Yellow Moon",Samuel French,2017
+521,Rajiv Joseph,Dakar 2000,DPS,Animals Out of Paper,DPS,2008
+522,Rajiv Joseph,Animals Out of Paper,DPS,Gruesome Playground Injuries,DPS,2010
+523,Rajiv Joseph,Gruesome Playground Injuries,DPS,The North Pool,DPS,2011
+524,Rajiv Joseph,The North Pool,DPS,Bengal Tiger at the Baghdad Zoo,DPS,2012
+525,Rajiv Joseph,Bengal Tiger at the Baghdad Zoo,DPS,The Lake Effect,DPS,2013
+526,Rajiv Joseph,The Lake Effect,DPS,Describe the Night,DPS,2014
+527,Rajiv Joseph,Describe the Night,DPS,Guards at the Taj,DPS,2015
+528,Rajiv Joseph,Guards at the Taj,DPS,Mr. Wolf,DPS,2016
+529,Rajiv Joseph,Mr. Wolf,DPS,Archduke,DPS,2017
+530,Rajiv Joseph,Archduke,DPS,Letters of Suresh,DPS,2021
+531,Rajiv Joseph,Letters of Suresh,DPS,King James,DPS,2022
+532,Rebecca Gilman,The Heart Is a Lonely Hunter,DPS,Luna Gale,Dramatic Publishing,2013
+533,Richard Bean,Under the Whaleback,DPS,"One Man, Two Guvnors",DPS,2013
+534,Richard Bean,"One Man, Two Guvnors",DPS,The Nap,DPS,2018
+535,Richard Greenberg,Three Days of Rain,DPS,Our Mother's Brief Affair,DPS,2015
+536,Richard Greenberg,Our Mother's Brief Affair,DPS,The Assembled Parties,DPS,2016
+537,Richard Greenberg,The Assembled Parties,DPS,The Violet Hour,DPS,2016
+538,Richard Strand,Butler,DPS,Ben Butler,DPS,2018
+539,Rinne Groff,Fire in Dreamland,DPS,Compulsion or the House Behind,DPS,2019
+540,Robert Askins,Hand to God,DPS,The Squirrels,DPS,2023
+541,Robert Caisley,Happy,Samuel French,Lucky Me,Samuel French,2014
+542,Robert Schenkkan,All the Way,DPS,The Great Society,DPS,2013
+543,Robert Schenkkan,The Great Society,DPS,By the Waters of Babylon,Playscripts,2014
+544,Rupert Holmes,Accomplice,Samuel French,A Time to Kill,Playscripts,2014
+545,Sam Shepard,Fool for Love,DPS,A Lie of the Mind,DPS,2011
+546,Sam Shepard,A Lie of the Mind,DPS,Ages of the Moon,DPS,2011
+547,Sam Shepard,Ages of the Moon,DPS,Buried Child,DPS,2013
+548,Sam Shepard,Buried Child,DPS,Eyes for Consuela,DPS,2013
+549,Sam Shepard,Eyes for Consuela,DPS,A Particle of Dread (Oedipus Variations),DPS,2014
+550,Sam Shepard,A Particle of Dread (Oedipus Variations),DPS,Kicking a Dead Horse,DPS,2014
+551,Samuel D. Hunter,The Whale,Samuel French,The Few,Samuel French,2013
+552,Samuel D. Hunter,The Few,Samuel French,Rest,Samuel French,2014
+553,Samuel D. Hunter,Rest,Samuel French,Lewiston,Samuel French,2018
+554,Samuel D. Hunter,Lewiston,Samuel French,Greater Clements,Samuel French,2019
+555,Samuel D. Hunter,Greater Clements,Samuel French,A Case for the Existence of God,Samuel French,2022
+556,Samuel D. Hunter,A Case for the Existence of God,Samuel French,Little Bear Ridge Road,Samuel French,2025
+557,Sanaz Toossi,Wish You Were Here,Samuel French,English,Samuel French,2022
+558,Sandy Rustin,Clue,DPS,The Cottage,DPS,2023
+559,Sarah Burgess,Dry Powder,DPS,Kings,DPS,2018
+560,Sarah Ruhl,Melancholy Play,Samuel French,The Clean House,Samuel French,2004
+561,Sarah Ruhl,The Clean House,Samuel French,Eurydice,Samuel French,2007
+562,Sarah Ruhl,Eurydice,Samuel French,"In the Next Room, or the vibrator play",Samuel French,2009
+563,Sarah Ruhl,"In the Next Room, or the vibrator play",Samuel French,Dead Man's Cell Phone,Samuel French,2010
+564,Sarah Ruhl,Dead Man's Cell Phone,Samuel French,Late: A Cowboy Song,Samuel French,2010
+565,Sarah Ruhl,Late: A Cowboy Song,Samuel French,Dear Elizabeth,Samuel French,2012
+566,Sarah Ruhl,Dear Elizabeth,Samuel French,For Peter Pan on her 70th birthday,Samuel French,2016
+567,Sarah Ruhl,For Peter Pan on her 70th birthday,Samuel French,Becky Nurse of Salem,Samuel French,2022
+568,Sarah Ruhl,Becky Nurse of Salem,Samuel French,Letters From Max,Samuel French,2023
+569,Sarah Treem,The How and the Why,DPS,When We Were Young and Unafraid,DPS,2014
+570,Selina Fillinger,Faceless,Samuel French,Something Clean,Samuel French,2019
+571,Selina Fillinger,Something Clean,Samuel French,"POTUS: Or, Behind Every Great Dumbass Are Seven Women Trying to Keep Him Alive",Samuel French,2022
+572,Seth Rozin,Two Jews Walk Into a War...,DPS,Human Rites,Broadway Play Publishing,2016
+573,Sharr White,Annapurna,DPS,The Other Place,DPS,2012
+574,Sharr White,The Other Place,DPS,The Snow Geese,DPS,2013
+575,Sharr White,The Snow Geese,DPS,The True,DPS,2018
+576,Sharr White,The True,DPS,Pictures From Home,Samuel French,2023
+577,Sharyn Rothstein,By the Water,DPS,All the Days,DPS,2015
+578,Sharyn Rothstein,All the Days,DPS,Landladies,DPS,2018
+579,Simon Stephens,Punk Rock,DPS,Harper Regan,DPS,2010
+580,Simon Stephens,Harper Regan,DPS,The Curious Incident of the Dog in the Night-Time,DPS,2012
+581,Simon Stephens,The Curious Incident of the Dog in the Night-Time,DPS,Heisenberg,DPS,2015
+582,Simon Stephens,Heisenberg,DPS,Morning Sun,DPS,2021
+583,Stefanie Zadravec,Honey Brown Eyes,DPS,The Electric Baby,DPS,2012
+584,Stephen Adly Guirgis,The Last Days of Judas Iscariot,DPS,The Motherfucker with the Hat,DPS,2011
+585,Stephen Adly Guirgis,The Motherfucker with the Hat,DPS,Between Riverside and Crazy,DPS,2014
+586,Stephen Adly Guirgis,Between Riverside and Crazy,DPS,Jesus Hopped the 'A' Train,DPS,2017
+587,Stephen Adly Guirgis,Jesus Hopped the 'A' Train,DPS,Our Lady of 121st Street,DPS,2017
+588,Stephen Adly Guirgis,Our Lady of 121st Street,DPS,Halfway Bitches Go Straight to Heaven,DPS,2019
+589,Stephen Belber,Match,DPS,Dusk Rings a Bell,DPS,2014
+590,Stephen Brown,Everything is Super Great,DPS,The Many Wondrous Realities of Jasmine Starr-Kidd,Samuel French,2023
+591,Stephen Karam,Speech and Debate,DPS,Sons of the Prophet,DPS,2011
+592,Stephen Karam,Sons of the Prophet,DPS,The Humans,DPS,2015
+593,Stephen Sachs,Bakersfield Mist,DPS,Citizen: An American Lyric,DPS,2015
+594,Stephen Sachs,Citizen: An American Lyric,DPS,Fatherland,TRW,2025
+595,Steve Martin,Picasso at the Lapin Agile,Samuel French,The Underpants,Samuel French,2012
+596,Steve Yockey,afterlife: a ghost story,Samuel French,Blackberry Winter,Samuel French,2015
+597,Steve Yockey,Blackberry Winter,Samuel French,Sleeping Giant,Samuel French,2019
+598,Steven Dietz,Becky's New Car,DPS,Dracula,DPS,2010
+599,Steven Dietz,Dracula,DPS,Jackie & Me,Dramatic Publishing,2010
+600,Steven Dietz,Last of the Boys,DPS,Sherlock Holmes: The Final Adventure,DPS,2010
+601,Steven Dietz,Sherlock Holmes: The Final Adventure,DPS,Shooting Star,DPS,2010
+602,Steven Dietz,Shooting Star,DPS,Yankee Tavern,DPS,2010
+603,Steven Dietz,Yankee Tavern,DPS,Inventing Van Gogh,DPS,2013
+604,Steven Dietz,Inventing Van Gogh,DPS,Rancho Mirage,DPS,2013
+605,Steven Dietz,Rancho Mirage,DPS,Lonely Planet,DPS,2014
+606,Steven Dietz,Lonely Planet,DPS,On Clover Road,Samuel French,2015
+607,Steven Dietz,On Clover Road,Samuel French,Bloomsday,DPS,2016
+608,Steven Dietz,Bloomsday,DPS,This Random World,DPS,2016
+609,Steven Dietz,This Random World,DPS,The Great Beyond,Dramatic Publishing,2018
+610,Steven Levenson,The Unavoidable Disappearance of Tom Durnin,DPS,If I Forget,DPS,2016
+611,Steven Levenson,If I Forget,DPS,The Unavoidable Disappearance of Tom Durnin,DPS,2016
+612,Suzan-Lori Parks,In the Blood,DPS,Fucking A,Samuel French,2000
+613,Suzan-Lori Parks,Fucking A,Samuel French,The Book of Grace,Samuel French,2010
+614,Suzan-Lori Parks,The Book of Grace,Samuel French,Topdog/Underdog,DPS,2011
+615,Suzan-Lori Parks,Topdog/Underdog,DPS,The Red Letter Plays: In the Blood,DPS,2017
+616,Suzan-Lori Parks,The Red Letter Plays: In the Blood,DPS,The America Play,DPS,2025
+617,Tanya Barfield,The Call,DPS,Blue Door,DPS,2015
+618,Tanya Barfield,Blue Door,DPS,Bright Half Life,DPS,2015
+619,Tarell Alvin McCraney,In the Red and Brown Water,DPS,Marcus; or the Secret of Sweet,DPS,2010
+620,Tarell Alvin McCraney,Marcus; or the Secret of Sweet,DPS,The Brothers Size,DPS,2010
+621,Tarell Alvin McCraney,The Brothers Size,DPS,Choir Boy,DPS,2012
+622,Tearrance Arvelle Chisholm,Br'er Cotton,Samuel French,"Hooded, or Being Black for Dummies",Samuel French,2017
+623,Terrence McNally,"Lips Together, Teeth Apart",DPS,A Perfect Ganesh,DPS,1993
+624,Terrence McNally,A Perfect Ganesh,DPS,Master Class,DPS,1995
+625,Terrence McNally,Master Class,DPS,Frankie and Johnny in the Clair de Lune,DPS,2010
+626,Terrence McNally,Frankie and Johnny in the Clair de Lune,DPS,Golden Age,DPS,2012
+627,Terrence McNally,Golden Age,DPS,The Lisbon Traviata,DPS,2012
+628,Terrence McNally,The Lisbon Traviata,DPS,Mothers and Sons,DPS,2013
+629,Terrence McNally,Mothers and Sons,DPS,It's Only a Play,DPS,2015
+630,Terrence McNally,It's Only a Play,DPS,Corpus Christi,DPS,2017
+631,Terrence McNally,Corpus Christi,DPS,Love! Valour! Compassion,DPS,2023
+632,Theresa Rebeck,Bad Dates,Samuel French,Mauritius,Samuel French,2007
+633,Theresa Rebeck,Mauritius,Samuel French,The Nest,Samuel French,2007
+634,Theresa Rebeck,The Nest,Samuel French,The Understudy,DPS,2010
+635,Theresa Rebeck,The Understudy,DPS,What We're Up Against,Samuel French,2011
+636,Theresa Rebeck,What We're Up Against,Samuel French,Seared,Samuel French,2016
+637,Theresa Rebeck,Seared,Samuel French,The Scene,Samuel French,2016
+638,Theresa Rebeck,The Scene,Samuel French,I Need That,Samuel French,2023
+639,Tom Dudzick,Greetings!,Samuel French,Over the Tavern,Playscripts,1994
+640,Tom Stoppard,The Real Inspector Hound,DPS,Arcadia,Samuel French,1993
+641,Tom Stoppard,Arcadia,Samuel French,On the Razzle,Samuel French,2012
+642,Tom Stoppard,On the Razzle,Samuel French,Indian Ink,Samuel French,2014
+643,Tom Stoppard,Indian Ink,Samuel French,The Hard Problem,DPS,2015
+644,Tom Stoppard,The Hard Problem,DPS,Hapgood,DPS,2018
+645,Tom Stoppard,Hapgood,DPS,Leopoldstadt,DPS,2020
+646,Tony Kushner,The Intelligent Homosexual's Guide to Capitalism and Socialism with a Key to the Scriptures,DPS,A Bright Room Called Day,Broadway Play Publishing,2016
+647,Tony Meneses,Guadalupe in the Guest Room,DPS,The Hombres,TRW,2019
+648,Topher Payne,Perfect Arrangement,Samuel French,Angry Fags,Samuel French,2019
+649,Tori Sampson,Cadillac Crew,Samuel French,If Pretty Hurts Ugly Must Be a Muhfucka,Samuel French,2019
+650,Tracey Scott Wilson,Buzzer,DPS,The Good Negro,DPS,2018
+651,Tracy Letts,Bug,DPS,August: Osage County,DPS,2007
+652,Tracy Letts,August: Osage County,DPS,Superior Donuts,DPS,2008
+653,Tracy Letts,Superior Donuts,DPS,Mary Page Marlowe,Samuel French,2016
+654,Tracy Letts,Mary Page Marlowe,Samuel French,Linda Vista,Samuel French,2019
+655,Tracy Letts,Linda Vista,Samuel French,The Minutes,Samuel French,2022
+656,Wallace Shawn,The Designated Mourner,DPS,Grasses of a Thousand Colors,DPS,2013
+657,Wallace Shawn,Grasses of a Thousand Colors,DPS,Marie and Bruce,DPS,2013
+658,Wallace Shawn,Marie and Bruce,DPS,Evening at the Talkhouse,DPS,2017
+659,Wendy MacLeod,Things Being What They Are,DPS,Women in Jeopardy!,DPS,2014
+660,Wendy MacLeod,Women in Jeopardy!,DPS,Slow Food,DPS,2018
+661,Will Eno,Middletown,Samuel French,Title and Deed,Samuel French,2012
+662,Will Eno,Title and Deed,Samuel French,Gnit,Samuel French,2013
+663,Will Eno,Gnit,Samuel French,The Flu Season,DPS,2013
+664,Will Eno,The Flu Season,DPS,The Realistic Joneses,Samuel French,2014
+665,Will Eno,The Realistic Joneses,Samuel French,"Wakey, Wakey",Samuel French,2017
+666,William Luce,Barrymore,Samuel French,The Belle of Amherst,DPS,2012
+667,William Missouri Downs,Kosher Lutherans,Samuel French,The Exit Interview,Samuel French,2012
+668,William Missouri Downs,The Exit Interview,Samuel French,Mad Gravity,Playscripts,2016
+669,Willy Russell,Educating Rita,Samuel French,Shirley Valentine,Samuel French,2010
+670,Yasmina Reza,Art,DPS,God of Carnage,DPS,2009
+671,Yasmina Reza,God of Carnage,DPS,The Unexpected Man,DPS,2017
+672,Young Jean Lee,Church,DPS,Straight White Men,DPS,2014
+673,Yussef El Guindi,Jihad Jones and the Kalashnikov Babes,DPS,Threesome,Broadway Play Publishing,2014

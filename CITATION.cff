@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+type: dataset
+title: "Every Paddle in the Room: the data"
+authors:
+  - family-names: Harbour
+    given-names: Jared
+version: "1.0.0"
+date-released: 2026-12-23
+license: [MIT, CC-BY-4.0]
+repository-code: "https://github.com/jharbour24/every-paddle-data"
